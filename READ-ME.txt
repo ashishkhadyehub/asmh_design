@@ -1,0 +1,9 @@
+APPLE HOSPITALS - DESIGN SAMPLES
+Extract the zip first, then open START-HERE.html in Chrome.
+Each option folder works alone. No internet is needed, except the Get directions links.
+
+Website pages (in each option folder): index, about, center-hospital, center-cancer,
+center-diagnostics, specialties, specialty, doctors, doctor, packages, events, event, contact.
+
+Admin panel (in the cms folder of each option): index (dashboard), enquiries, doctors,
+add-doctor, add-event, testimonials, chatbot, help.
